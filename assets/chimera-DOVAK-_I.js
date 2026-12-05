@@ -1,0 +1,1 @@
+var e=new URL(`chimera-DgbpcbbB.wasm`,import.meta.url).href;export{e as default};
